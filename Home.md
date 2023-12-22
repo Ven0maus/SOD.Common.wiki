@@ -1,10 +1,6 @@
-## Introduction
+## Documentation
 
-Welcome to the documentation for **SOD.Common**. 
-This documentation serves as a guide for developers, 
-providing information on the features and extensions the library provides.
-
-## Table of Contents
+Documentation for **SOD.Common**.
 
 - [Features](#features)
 - [Extensions](#features)
