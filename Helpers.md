@@ -4,7 +4,6 @@
 - [Time](#time)
 - [SaveGame](#savegame)
 - [InputDetection](#inputdetection)
-- [MersenneTwisterRandom](#mersennetwisterrandom)
 
 ## GameMessage
 Contains various helper methods related to displaying messages in-game.
