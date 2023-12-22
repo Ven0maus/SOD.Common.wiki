@@ -1,5 +1,3 @@
-# Documentation
-
 ## Introduction
 
 Welcome to the documentation for **SOD.Common**. 
