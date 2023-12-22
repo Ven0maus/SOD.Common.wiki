@@ -1,4 +1,4 @@
-Documentation for **v1.0.4**
+Documentation for **v1.1.0**
 
 - [PluginController](https://github.com/Ven0maus/SOD.Common/wiki/1.-PluginController): Provides a useful base for your plugin class
 - [Helpers](https://github.com/Ven0maus/SOD.Common/wiki/2.-Helpers): Provides an overview of all the Lib. helper classes
